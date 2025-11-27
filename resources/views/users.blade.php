@@ -11,8 +11,8 @@
 
 <body class="max-h-screen">
     <div class="overflow-x-auto container mt-24 mx-auto">
-        <table class="table border border-black">
-            <thead class="border">
+        <table class="table border-black">
+            <thead>
                 <tr>
                     <th>Id</th>
                     <th>Name</th>
